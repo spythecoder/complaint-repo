@@ -22,7 +22,7 @@ const KV_REST_API_TOKEN =
 const KV_COMPLAINTS_KEY = "complaints";
 const kvEnabled = Boolean(KV_REST_API_URL && KV_REST_API_TOKEN);
 app.use(cors());
-app.use(express.json());
+app.use(express.json({ limit: "10mb" }));
 app.use(express.static(frontendDir));
 
 async function readComplaints() {
@@ -43,7 +43,7 @@ async function readComplaints() {
   } catch (err) {
     if (err && err.code === "ENOENT") return [];
     console.error("Error reading complaints:", err);
-    return [];
+    throw err;
   }
 }
 
@@ -160,10 +160,6 @@ app.get("/api/health", (req, res) => {
         ? "STORAGE"
         : "none"
   });
-});
-
-app.get("/", (req, res) => {
-  res.send("Backend Running");
 });
 
 app.listen(PORT, () => {

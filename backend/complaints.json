@@ -1,1 +1,83 @@
-[]
+[
+  {
+    "id": 1779977721105,
+    "name": "nitin",
+    "usn": "2",
+    "department": "ISE",
+    "category": "Technical / WiFi Issues",
+    "title": "wifi",
+    "description": "the wifi in lab is not working properly",
+    "status": "Pending",
+    "adminReply": "No reply yet"
+  },
+  {
+    "id": 1779977725227,
+    "name": "nitin",
+    "usn": "2",
+    "department": "ISE",
+    "category": "Technical / WiFi Issues",
+    "title": "wifi",
+    "description": "the wifi in lab is not working properly",
+    "status": "Pending",
+    "adminReply": "No reply yet"
+  },
+  {
+    "id": 1779977920751,
+    "name": "nitin",
+    "usn": "2ba24is084",
+    "department": "ISE",
+    "category": "Technical / WiFi Issues",
+    "title": "wifi",
+    "description": "the lab wifi is not working properly",
+    "status": "In Progress",
+    "adminReply": "I WILL RESOLVE TIHS\n"
+  },
+  {
+    "id": 1779979328505,
+    "name": "nitin",
+    "usn": "2ba24is084",
+    "email": "nitinsunadholi729@gmail.com",
+    "phone": "8095692472",
+    "department": "ISE",
+    "category": "Technical / WiFi Issues",
+    "urgency": "Medium",
+    "title": "WIFI",
+    "description": "LAB WIFI IS NOT WORKING PROPERLY",
+    "status": "Pending",
+    "adminReply": "No reply yet",
+    "isAnonymous": false,
+    "evidence": null
+  },
+  {
+    "id": 1779979426686,
+    "name": "nitin",
+    "usn": "2ba24is084",
+    "email": "nitinsunadholi729@gmail.com",
+    "phone": "8095692472",
+    "department": "Mechanical",
+    "category": "Cafeteria Issues",
+    "urgency": "Medium",
+    "title": "CAFE",
+    "description": "CAFE IS EXPENSIVE",
+    "status": "Pending",
+    "adminReply": "No reply yet",
+    "isAnonymous": true,
+    "evidence": null
+  },
+  {
+    "id": 1779997754725,
+    "name": "nitin",
+    "usn": "2ba24is084",
+    "email": "nitinsunadholi729@gmail.com",
+    "phone": "8095692472",
+    "department": "ISE",
+    "category": "Infrastructure Problems",
+    "urgency": "High",
+    "title": "infra",
+    "description": "infra is falling",
+    "status": "Pending",
+    "adminReply": "No reply yet",
+    "isAnonymous": false,
+    "evidence": null
+  }
+]
